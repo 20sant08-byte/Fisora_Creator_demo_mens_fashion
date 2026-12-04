@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Mens Fashion: shirts, T-shirts, pants and shoes for men.">
+<meta name="author" content="Fisora Creator">
+<title>Mens Fashion</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Serif+Display&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- Mens Fashion. Files: index.html (page), style.css (design), script.js (products and logic). Developed by: Fisora Creator -->
+<header><div class="wrap top">
+<a class="brandlink" href="#" data-home aria-label="Mens Fashion home"><img src="logo.svg" alt="Mens Fashion logo" width="54" height="54"><span class="brand">Mens Fashion</span></a>
+<form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search shirts, jeans, shoes" aria-label="Search products"><button class="sbtn fx" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button></form>
+<button class="tgl fx" id="theme" aria-label="Switch dark or light theme" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button>
+</div></header>
+<nav aria-label="Categories"><button class="fab fx" id="fab" hidden aria-label="Back to home" data-home>←</button><div class="wrap" id="nav"></div></nav>
+<main class="wrap">
+<div id="home">
+<section class="hero" aria-label="Featured">
+<div class="view"><div class="track" id="track"></div></div>
+<button class="arrow prev fx" id="prev" aria-label="Previous slide">‹</button><button class="arrow next fx" id="next" aria-label="Next slide">›</button>
+<div class="dots" id="dots"></div>
+</section>
+<h2 class="title">Shop by category</h2>
+<div class="cats" id="cats"></div>
+</div>
+<section id="products"><div id="list"></div></section>
+</main>
+<section class="about"><div class="wrap">
+<img src="logo.svg" alt="" width="64" height="64">
+<h2>Dress well and the day follows.</h2>
+<p>Mens Fashion brings together everyday shirts, T-shirts, pants and shoes in one place, from easy weekend checks to formal pairs for the office.</p>
+</div></section>
+<section class="contact" id="contact"><div class="wrap">
+<div class="tag"><span class="hole"></span><h2>Come say hello</h2><p>Ask about sizes, colours or what’s in stock. Pick how you’d like to reach us.</p>
+<ul class="ways"><li><b>Call</b><a href="tel:+910000000000">+91 00000 00000</a></li><li><b>WhatsApp</b><a href="https://wa.me/910000000000" target="_blank" rel="noopener">Chat with us</a></li><li><b>Email</b><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></li><li><b>Visit</b><span>Your shop address here</span></li><li><b>Open</b><span>Add your daily hours</span></li></ul></div>
+<div class="note"><h3>Tell us what you need</h3>
+<label>Your name<input id="nm" autocomplete="name"></label>
+<div class="lf"><span id="lkl">Looking for</span><div class="cs" id="cs"><button type="button" class="csb fx" id="lk" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lkl" data-v="Shirts">Shirts</button><ul class="cso" id="cso" role="listbox" aria-labelledby="lkl" hidden><li role="option" tabindex="0" aria-selected="true">Shirts</li><li role="option" tabindex="0" aria-selected="false">T-shirts</li><li role="option" tabindex="0" aria-selected="false">Pants</li><li role="option" tabindex="0" aria-selected="false">Shoes</li></ul></div></div>
+<label>Size and message<textarea id="ms" rows="3" placeholder="e.g. Size M, black shirt for an office event"></textarea></label>
+<a class="shop fx" id="send" target="_blank" rel="noopener" href="#">Send on WhatsApp</a></div>
+</div></section>
+<footer><div class="wrap">
+<p>© Mens Fashion. Shirts, T-shirts, pants and shoes for men.</p>
+<div class="dev"><span>Designed and developed by</span><span class="devname"><img src="images/fisora-icon.png" alt="" width="22" height="22"><b>Fisora Creator</b></span></div>
+</div></footer>
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="Product details"><div class="pg">
+<button class="x" id="x" aria-label="Close">×</button>
+<div class="pimgw"><img id="pimg" alt=""><div class="ptag" id="poff"></div></div>
+<div class="pinfo"><div class="pbody">
+<div class="pcat" id="pcat"></div><h2 id="pname"></h2>
+<div><span class="lbl">Colours</span><div class="cols" id="pcol"></div></div>
+<div><div class="szh"><span class="lbl">Select Size</span><button class="sc" id="sct" hidden aria-expanded="false">Size Chart</button></div><div class="szs" id="psz"></div><table class="chart" id="chart" hidden><caption>Chest in inches. Approximate, fit varies by style.</caption><tr><th>Size</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>XXL</th></tr><tr><th>Chest</th><td>38</td><td>40</td><td>42</td><td>44</td><td>46</td></tr></table></div>
+<div><span class="lbl">More like this</span><div id="more"></div></div>
+<p class="pnote">Prices are approximate and may change in store.</p>
+</div>
+<div class="pbuy"><div class="price"><b id="pnow"></b><s id="pold"></s><em id="ppct"></em></div><a class="order fx" id="pask" target="_blank" rel="noopener" href="#">Order on WhatsApp</a><button class="back fx" id="back2">← Back to shop</button></div>
+</div></div></div>
+<script src="script.js"></script>
+</body></html>
